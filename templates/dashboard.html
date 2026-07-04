@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admission Leads Dashboard</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            margin:40px;
+        }
+
+        table{
+            border-collapse: collapse;
+            width:100%;
+        }
+
+        th,td{
+            border:1px solid black;
+            padding:10px;
+            text-align:left;
+        }
+
+        th{
+            background:#f0f0f0;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Admission Leads Dashboard</h1>
+
+<table>
+
+<tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Phone</th>
+    <th>Email</th>
+    <th>Course</th>
+</tr>
+
+{% for lead in leads %}
+<tr>
+    <td>{{ lead.id }}</td>
+    <td>{{ lead.name }}</td>
+    <td>{{ lead.phone }}</td>
+    <td>{{ lead.email }}</td>
+    <td>{{ lead.course }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>

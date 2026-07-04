@@ -1,0 +1,23 @@
+{
+  "institute_name": "ABC Coaching",
+
+  "courses": [
+    {
+      "name": "JEE",
+      "fees": "50000",
+      "duration": "1 year"
+    },
+    {
+      "name": "NEET",
+      "fees": "60000",
+      "duration": "1 year"
+    },
+    {
+      "name": "Python Full Stack",
+      "fees": "25000",
+      "duration": "6 months"
+    }
+  ],
+
+  "contact": "9876543210"
+}

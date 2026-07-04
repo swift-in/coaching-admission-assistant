@@ -1,0 +1,6 @@
+.env
+env_backup.txt
+__pycache__/
+*.pyc
+leads.db
+leads_export.csv
